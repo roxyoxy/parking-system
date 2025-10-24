@@ -6,8 +6,11 @@
     ]
   },
   "ExpandedNodes": [
-    ""
+    "",
+    "\\build",
+    "\\out",
+    "\\parking-system"
   ],
-  "SelectedNode": "\\CMakeLists.txt",
+  "SelectedNode": "\\.gitignore.txt",
   "PreviewInSolutionExplorer": false
 }

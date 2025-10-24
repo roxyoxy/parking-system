@@ -1,0 +1,16 @@
+.vs/
+build*/
+out*/
+x64/
+x86/
+*.user
+*.pdb
+*.exe
+*.ilk
+*.exp
+*.lib
+*.idb
+*.tlog
+*.lastbuildstate
+*~
+*.tmp
