@@ -1,0 +1,10 @@
+# ninja log v6
+20	1289	7830255141943840	parking_system_autogen/timestamp	97ea49a8d1b5fc9f
+20	1289	7830255141943840	parking_system_autogen/mocs_compilation.cpp	97ea49a8d1b5fc9f
+20	1289	7830255141943840	D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/parking_system_autogen/timestamp	97ea49a8d1b5fc9f
+20	1289	7830255141943840	D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/parking_system_autogen/mocs_compilation.cpp	97ea49a8d1b5fc9f
+1324	1917	7830255143232272	CMakeFiles/parking_system.dir/parkingsystem.cpp.obj	266964abc9b3773e
+1296	3314	7830255142952109	CMakeFiles/parking_system.dir/parking_system_autogen/mocs_compilation.cpp.obj	e9274e189710e4cb
+1305	3385	7830255143030191	CMakeFiles/parking_system.dir/main.cpp.obj	7d321e63650e21c5
+1314	3638	7830255143125517	CMakeFiles/parking_system.dir/mainwindow.cpp.obj	a7401514f3ed0a7f
+3638	3928	7830255166372189	parking_system.exe	5b4bdcc376cf08e8

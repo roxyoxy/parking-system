@@ -1,0 +1,10 @@
+# ninja log v6
+25	574	7830256550997138	parking_system_autogen/timestamp	4aa91921ca77ee35
+25	574	7830256550997138	parking_system_autogen/mocs_compilation.cpp	4aa91921ca77ee35
+25	574	7830256550997138	D:/parking_system/out/build/debug/parking_system_autogen/timestamp	4aa91921ca77ee35
+25	574	7830256550997138	D:/parking_system/out/build/debug/parking_system_autogen/mocs_compilation.cpp	4aa91921ca77ee35
+608	909	7830256552159133	CMakeFiles/parking_system.dir/parkingsystem.cpp.obj	6113e48995428a7d
+581	1757	7830256551889801	CMakeFiles/parking_system.dir/parking_system_autogen/mocs_compilation.cpp.obj	10d5519992e59d5c
+589	1767	7830256551957792	CMakeFiles/parking_system.dir/main.cpp.obj	d5e7384a3d190378
+596	1898	7830256552033006	CMakeFiles/parking_system.dir/mainwindow.cpp.obj	2a721682d0cdfef3
+1898	2276	7830256565055386	parking_system.exe	20d0f0c770e6b07b

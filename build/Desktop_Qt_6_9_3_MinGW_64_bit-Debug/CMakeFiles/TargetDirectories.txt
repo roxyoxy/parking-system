@@ -1,0 +1,9 @@
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/parking_system.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/parking_system_autogen_timestamp_deps.dir
+D:/parking_system/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/parking_system_autogen.dir
