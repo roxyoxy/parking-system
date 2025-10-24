@@ -7,10 +7,8 @@
   },
   "ExpandedNodes": [
     "",
-    "\\build",
-    "\\out",
     "\\parking-system"
   ],
-  "SelectedNode": "\\.gitignore.txt",
+  "SelectedNode": "\\mainwindow.cpp",
   "PreviewInSolutionExplorer": false
 }
